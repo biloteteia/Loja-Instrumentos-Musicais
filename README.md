@@ -43,37 +43,37 @@ Middlewares globais (aplicados em todas as rotas): `cors`, `express.json()` e lo
 ## Prints de Testes
 
 1. **GET `/instrumentos` (200)**  
-![GET instrumentos](/prins-thunderclient/GETinstrumentos-200.png)  
+![GET instrumentos](/prints-thunderclient/GETinstrumentos-200.png)  
 
 2. **GET `/instrumentos/1` (200)**  
-![GET instrumentos/1](/prins-thunderclient/GETinstrumentos.1-200.png)  
+![GET instrumentos/1](/prints-thunderclient/GETinstrumentos.1-200.png)  
 
 3. **GET `/instrumentos/abc` (400 — `validarId`)**  
-![GET instrumentos/abc](/prins-thunderclient/GETinstrumentos.abc-400.png)  
+![GET instrumentos/abc](/prints-thunderclient/GETinstrumentos.abc-400.png)  
 
 4. **POST `/instrumentos` (201)**  
-![POST instrumentos](/prins-thunderclient/POSTinstrumentos-201.png)  
+![POST instrumentos](/prints-thunderclient/POSTinstrumentos-201.png)  
 
 5. **POST `/instrumentos` com categoria inválida (400 — `validarCategoria`)**  
-![POST instrumentos](/prins-thunderclient/POSTinstrumentos-400.png)  
+![POST instrumentos](/prints-thunderclient/POSTinstrumentos-400.png)  
 
 6. **PUT `/instrumentos/1` (200)**  
-![PUT instrumentos](/prins-thunderclient/PUTinstrumentos.1-200.png)  
+![PUT instrumentos](/prints-thunderclient/PUTinstrumentos.1-200.png)  
 
 7. **DELETE `/instrumentos/5` (200)**  
-![DELETE instrumentos/5](/prins-thunderclient/DELETEinstrumentos.5-200.png)  
+![DELETE instrumentos/5](/prints-thunderclient/DELETEinstrumentos.5-200.png)  
 
 8. **POST `/usuarios` (201 — dados de um integrante)**  
-![POST usuarios](/prins-thunderclient/POSTusuarios-201.png)  
+![POST usuarios](/prints-thunderclient/POSTusuarios-201.png)  
 
 9. **POST `/usuarios` sem `@` ou campo vazio (400 — `validarUsuario`)**  
-![POST usuarios](/prins-thunderclient/POSTusuarios-400.png)  
+![POST usuarios](/prints-thunderclient/POSTusuarios-400.png)  
 
 10. **POST `/login` (200 — dados de um integrante)**  
-![POST login](/prins-thunderclient/POSTlogin-200.png)  
+![POST login](/prints-thunderclient/POSTlogin-200.png)  
 
 11. **POST `/login` com senha errada (401)**  
-![POST login](/prins-thunderclient/POSTlogin-401.png)  
+![POST login](/prints-thunderclient/POSTlogin-401.png)  
 
 12. **Terminal exibindo o log global com `[Loja de Instrumentos Musicais]`**  
-![Log Global](/prins-thunderclient/logGlobal.png)  
+![Log Global](/prints-thunderclient/logGlobal.png)  
