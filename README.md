@@ -4,7 +4,8 @@ Atividade Final da disciplina **Desenvolvimento WEB (Back-End)** (UEPB CAMPUS V 
 Análise e Desenvolvimento de Sistemas (ADS) - P3
 
 ## Tema
-**Loja de Instrumentos Musicais**
+**Loja de Instrumentos Musicais**  
+![GET instrumentos](/prints-thunderclient/print-frontend.png)  
 
 - Recurso principal: `/instrumentos`
 - Arquivo de dados: `data/instrumentos.json`
