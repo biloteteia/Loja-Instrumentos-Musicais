@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nome": "Violão Acústico Folk Atualizado",
+    "preco": 899.9,
+    "categoria": "Cordas",
+    "marca": "Tagima"
+  },
+  {
+    "id": 2,
+    "nome": "Teclado Arranjador 61 Teclas",
+    "preco": 1499,
+    "categoria": "Teclas",
+    "marca": "Yamaha"
+  },
+  {
+    "id": 3,
+    "nome": "Bateria Acústica Completa",
+    "preco": 3299.9,
+    "categoria": "Percussão",
+    "marca": "Pearl"
+  },
+  {
+    "id": 4,
+    "nome": "Flauta Transversal",
+    "preco": 1250,
+    "categoria": "Sopro",
+    "marca": "Eagle"
+  }
+]

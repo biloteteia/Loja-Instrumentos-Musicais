@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nome": "Vanessa",
+    "email": "vanessa@email.com",
+    "senha": "4321"
+  },
+  {
+    "id": 2,
+    "nome": "Joao",
+    "email": "joaozinho@email.com",
+    "senha": "5678"
+  },
+  {
+    "id": 3,
+    "nome": "Rafaela",
+    "email": "integrante3@email.com",
+    "senha": "8765"
+  },
+  {
+    "id": 4,
+    "nome": "Victor",
+    "email": "vito@gmail.com",
+    "senha": "1234"
+  },
+  {
+    "id": 5,
+    "nome": "Nome do Cliente",
+    "email": "cliente@email.com",
+    "senha": "1234"
+  }
+]
