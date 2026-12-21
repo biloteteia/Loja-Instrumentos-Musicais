@@ -73,7 +73,7 @@ Middlewares globais (aplicados em todas as rotas): `cors`, `express.json()` e lo
 ![POST login](/prints-thunderclient/POSTlogin-200.png)  
 
 11. **POST `/login` com senha errada (401)**  
-![POST login](/prins-thunderclient/POSTlogin-401.png)  
+![POST login](/prints-thunderclient/POSTlogin-401.png)  
 
 12. **Terminal exibindo o log global com `[Loja de Instrumentos Musicais]`**  
-![Log Global](/prins-thunderclient/logGlobal.png)  
+![Log Global](/prints-thunderclient/logGlobal.png)  
