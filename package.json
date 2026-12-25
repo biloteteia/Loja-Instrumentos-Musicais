@@ -1,7 +1,7 @@
 {
   "name": "loja-de-instrumentos-musicais",
   "version": "1.0.0",
-  "description": "API REST para venda de instrumentos musicais - Atividade Final Desenvolvimento WEB (UEPB)",
+  "description": "API REST para venda de instrumentos musicais - Atividade Final Back-End (UEPB)",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
