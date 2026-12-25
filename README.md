@@ -13,7 +13,7 @@ Análise e Desenvolvimento de Sistemas (ADS) - P3
 - Campos específicos do tema: `categoria` e `marca`
 - Categorias válidas: `Cordas`, `Teclas`, `Percussão`, `Sopro`, `Eletrônicos`
 
-## Integrantes do Grupo
+## Realizado por
 
 - Victor Adriel Venancio de Souza - Matrícula: `2025206510118` - Email: `v.adriel@aluno.uepb.edu.br`
 
